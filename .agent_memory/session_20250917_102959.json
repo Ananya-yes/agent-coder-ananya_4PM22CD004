@@ -1,0 +1,171 @@
+{
+  "session_id": "20250917_102959",
+  "events": [
+    {
+      "timestamp": "2025-09-17T10:29:59.019996",
+      "event_type": "parser_creation_start",
+      "data": {
+        "bank_name": "karnataka",
+        "pdf_path": "karnataka_sample.pdf",
+        "csv_path": "karnataka_sample.csv"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:29:59.020983",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 1,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:30:02.093811",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka",
+        "attempt": 1,
+        "errors": [
+          "Parser returned empty DataFrame"
+        ],
+        "learning_entry": {
+          "attempt": 1,
+          "timestamp": "2025-09-17T10:30:02.093783",
+          "error_categories": {
+            "parsing": 1
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:30:03.096549",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 2,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:30:05.673334",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka",
+        "attempt": 2,
+        "errors": [
+          "Parser returned empty DataFrame",
+          "Parser returned empty DataFrame"
+        ],
+        "learning_entry": {
+          "attempt": 2,
+          "timestamp": "2025-09-17T10:30:05.673321",
+          "error_categories": {
+            "parsing": 2
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:30:06.676293",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 3,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:30:19.830370",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka",
+        "attempt": 3,
+        "errors": [
+          "Parser returned empty DataFrame",
+          "Parser returned empty DataFrame",
+          "Parser returned empty DataFrame"
+        ],
+        "learning_entry": {
+          "attempt": 3,
+          "timestamp": "2025-09-17T10:30:19.830328",
+          "error_categories": {
+            "parsing": 3
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:30:20.833734",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 4,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:30:51.091576",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka",
+        "attempt": 4,
+        "errors": [
+          "Parser returned empty DataFrame",
+          "Parser returned empty DataFrame",
+          "Test error: name 'pd' is not defined"
+        ],
+        "learning_entry": {
+          "attempt": 4,
+          "timestamp": "2025-09-17T10:30:51.091546",
+          "error_categories": {
+            "parsing": 3,
+            "other": 1
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:30:52.095265",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 5,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:31:21.060125",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka",
+        "attempt": 5,
+        "errors": [
+          "Parser returned empty DataFrame",
+          "Test error: name 'pd' is not defined",
+          "Parser returned empty DataFrame"
+        ],
+        "learning_entry": {
+          "attempt": 5,
+          "timestamp": "2025-09-17T10:31:21.060114",
+          "error_categories": {
+            "parsing": 4,
+            "other": 1
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:31:21.061357",
+      "event_type": "parser_creation_failed",
+      "data": {
+        "bank": "karnataka",
+        "attempts": 5,
+        "final_errors": [
+          "Parser returned empty DataFrame",
+          "Test error: name 'pd' is not defined",
+          "Parser returned empty DataFrame"
+        ]
+      }
+    }
+  ]
+}

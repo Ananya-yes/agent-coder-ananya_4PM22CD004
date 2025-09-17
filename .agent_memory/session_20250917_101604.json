@@ -1,0 +1,173 @@
+{
+  "session_id": "20250917_101604",
+  "events": [
+    {
+      "timestamp": "2025-09-17T10:16:04.580139",
+      "event_type": "parser_creation_start",
+      "data": {
+        "bank_name": "karnataka",
+        "pdf_path": "karnataka_sample.pdf",
+        "csv_path": "karnataka_sample.csv"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:16:04.582120",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 1,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:16:08.831218",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka",
+        "attempt": 1,
+        "errors": [
+          "Parser returned empty DataFrame"
+        ],
+        "learning_entry": {
+          "attempt": 1,
+          "timestamp": "2025-09-17T10:16:08.831194",
+          "error_categories": {
+            "parsing": 1
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:16:09.835031",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 2,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:16:11.598291",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka",
+        "attempt": 2,
+        "errors": [
+          "Parser returned empty DataFrame",
+          "Test error: name 'pdf_path' is not defined"
+        ],
+        "learning_entry": {
+          "attempt": 2,
+          "timestamp": "2025-09-17T10:16:11.598267",
+          "error_categories": {
+            "parsing": 1,
+            "other": 1
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:16:12.600715",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 3,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:16:25.722179",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka",
+        "attempt": 3,
+        "errors": [
+          "Parser returned empty DataFrame",
+          "Test error: name 'pdf_path' is not defined",
+          "Test error: name 'pdf_path' is not defined"
+        ],
+        "learning_entry": {
+          "attempt": 3,
+          "timestamp": "2025-09-17T10:16:25.722163",
+          "error_categories": {
+            "parsing": 1,
+            "other": 2
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:16:26.724436",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 4,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:16:57.853027",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka",
+        "attempt": 4,
+        "errors": [
+          "Test error: name 'pdf_path' is not defined",
+          "Test error: name 'pdf_path' is not defined",
+          "Test error: name 'pdf_path' is not defined"
+        ],
+        "learning_entry": {
+          "attempt": 4,
+          "timestamp": "2025-09-17T10:16:57.852994",
+          "error_categories": {
+            "parsing": 1,
+            "other": 3
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:16:58.855882",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 5,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:17:27.916731",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka",
+        "attempt": 5,
+        "errors": [
+          "Test error: name 'pdf_path' is not defined",
+          "Test error: name 'pdf_path' is not defined",
+          "Test error: name 'pdf_path' is not defined"
+        ],
+        "learning_entry": {
+          "attempt": 5,
+          "timestamp": "2025-09-17T10:17:27.916703",
+          "error_categories": {
+            "parsing": 1,
+            "other": 4
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:17:27.918718",
+      "event_type": "parser_creation_failed",
+      "data": {
+        "bank": "karnataka",
+        "attempts": 5,
+        "final_errors": [
+          "Test error: name 'pdf_path' is not defined",
+          "Test error: name 'pdf_path' is not defined",
+          "Test error: name 'pdf_path' is not defined"
+        ]
+      }
+    }
+  ]
+}

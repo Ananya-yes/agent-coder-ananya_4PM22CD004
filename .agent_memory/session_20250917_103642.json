@@ -1,0 +1,173 @@
+{
+  "session_id": "20250917_103642",
+  "events": [
+    {
+      "timestamp": "2025-09-17T10:36:42.312607",
+      "event_type": "parser_creation_start",
+      "data": {
+        "bank_name": "karnataka",
+        "pdf_path": "c:\\Users\\Ragini Nigale\\Downloads\\4982XXXXXXXX3601_4118534875_unlocked.pdf",
+        "csv_path": "c:\\Users\\Ragini Nigale\\Downloads\\4982XXXXXXXX3601_4118534875_unlocked.csv"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:36:42.314149",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 1,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:36:46.103427",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka",
+        "attempt": 1,
+        "errors": [
+          "Parser returned empty DataFrame"
+        ],
+        "learning_entry": {
+          "attempt": 1,
+          "timestamp": "2025-09-17T10:36:46.103410",
+          "error_categories": {
+            "parsing": 1
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:36:47.109534",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 2,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:36:49.770174",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka",
+        "attempt": 2,
+        "errors": [
+          "Parser returned empty DataFrame",
+          "Row count mismatch: expected ~1146, got 532"
+        ],
+        "learning_entry": {
+          "attempt": 2,
+          "timestamp": "2025-09-17T10:36:49.770161",
+          "error_categories": {
+            "parsing": 1,
+            "other": 1
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:36:50.774457",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 3,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:37:02.734032",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka",
+        "attempt": 3,
+        "errors": [
+          "Parser returned empty DataFrame",
+          "Row count mismatch: expected ~1146, got 532",
+          "Parser returned empty DataFrame"
+        ],
+        "learning_entry": {
+          "attempt": 3,
+          "timestamp": "2025-09-17T10:37:02.734021",
+          "error_categories": {
+            "parsing": 2,
+            "other": 1
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:37:03.736485",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 4,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:37:30.747667",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka",
+        "attempt": 4,
+        "errors": [
+          "Row count mismatch: expected ~1146, got 532",
+          "Parser returned empty DataFrame",
+          "Parser returned empty DataFrame"
+        ],
+        "learning_entry": {
+          "attempt": 4,
+          "timestamp": "2025-09-17T10:37:30.747657",
+          "error_categories": {
+            "parsing": 3,
+            "other": 1
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:37:31.750084",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 5,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:37:59.139085",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka",
+        "attempt": 5,
+        "errors": [
+          "Parser returned empty DataFrame",
+          "Parser returned empty DataFrame",
+          "Parser returned empty DataFrame"
+        ],
+        "learning_entry": {
+          "attempt": 5,
+          "timestamp": "2025-09-17T10:37:59.139066",
+          "error_categories": {
+            "parsing": 4,
+            "other": 1
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:37:59.140442",
+      "event_type": "parser_creation_failed",
+      "data": {
+        "bank": "karnataka",
+        "attempts": 5,
+        "final_errors": [
+          "Parser returned empty DataFrame",
+          "Parser returned empty DataFrame",
+          "Parser returned empty DataFrame"
+        ]
+      }
+    }
+  ]
+}

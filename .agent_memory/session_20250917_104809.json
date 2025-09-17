@@ -1,0 +1,173 @@
+{
+  "session_id": "20250917_104809",
+  "events": [
+    {
+      "timestamp": "2025-09-17T10:48:09.949645",
+      "event_type": "parser_creation_start",
+      "data": {
+        "bank_name": "karnataka4",
+        "pdf_path": "c:\\Users\\Ragini Nigale\\Downloads\\4982XXXXXXXX3601_4118534875_unlocked.pdf",
+        "csv_path": "c:\\Users\\Ragini Nigale\\Downloads\\4982XXXXXXXX3601_4118534875_unlocked.csv"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:48:09.950745",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 1,
+        "bank": "karnataka4"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:48:12.952589",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka4",
+        "attempt": 1,
+        "errors": [
+          "Parser returned empty DataFrame"
+        ],
+        "learning_entry": {
+          "attempt": 1,
+          "timestamp": "2025-09-17T10:48:12.952569",
+          "error_categories": {
+            "parsing": 1
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:48:13.956047",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 2,
+        "bank": "karnataka4"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:48:16.482846",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka4",
+        "attempt": 2,
+        "errors": [
+          "Parser returned empty DataFrame",
+          "Test error: strptime() argument 2 must be str, not None"
+        ],
+        "learning_entry": {
+          "attempt": 2,
+          "timestamp": "2025-09-17T10:48:16.482831",
+          "error_categories": {
+            "parsing": 1,
+            "other": 1
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:48:17.485691",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 3,
+        "bank": "karnataka4"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:48:28.649810",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka4",
+        "attempt": 3,
+        "errors": [
+          "Parser returned empty DataFrame",
+          "Test error: strptime() argument 2 must be str, not None",
+          "Test error: Argument 'fmt' has incorrect type (expected str, got list)"
+        ],
+        "learning_entry": {
+          "attempt": 3,
+          "timestamp": "2025-09-17T10:48:28.649796",
+          "error_categories": {
+            "parsing": 1,
+            "other": 2
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:48:29.652407",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 4,
+        "bank": "karnataka4"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:48:56.637661",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka4",
+        "attempt": 4,
+        "errors": [
+          "Test error: strptime() argument 2 must be str, not None",
+          "Test error: Argument 'fmt' has incorrect type (expected str, got list)",
+          "Test error: name 'pd' is not defined"
+        ],
+        "learning_entry": {
+          "attempt": 4,
+          "timestamp": "2025-09-17T10:48:56.637628",
+          "error_categories": {
+            "parsing": 2,
+            "other": 2
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:48:57.640151",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 5,
+        "bank": "karnataka4"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:49:25.771928",
+      "event_type": "refinement",
+      "data": {
+        "bank": "karnataka4",
+        "attempt": 5,
+        "errors": [
+          "Test error: Argument 'fmt' has incorrect type (expected str, got list)",
+          "Test error: name 'pd' is not defined",
+          "Test error: Argument 'fmt' has incorrect type (expected str, got list)"
+        ],
+        "learning_entry": {
+          "attempt": 5,
+          "timestamp": "2025-09-17T10:49:25.771915",
+          "error_categories": {
+            "parsing": 2,
+            "other": 3
+          },
+          "primary_issue": "parsing"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:49:25.773350",
+      "event_type": "parser_creation_failed",
+      "data": {
+        "bank": "karnataka4",
+        "attempts": 5,
+        "final_errors": [
+          "Test error: Argument 'fmt' has incorrect type (expected str, got list)",
+          "Test error: name 'pd' is not defined",
+          "Test error: Argument 'fmt' has incorrect type (expected str, got list)"
+        ]
+      }
+    }
+  ]
+}

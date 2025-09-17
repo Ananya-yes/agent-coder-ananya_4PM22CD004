@@ -15,41 +15,35 @@ Create a `.env` file in project root:
 GROQ_API_KEY=your_groq_api_key_here
 ```
 
-### Step 3: Prepare Sample Data
-Place your bank PDF and expected CSV in `data/[bank_name]/`:
-```
-data/
-  icici/
-    icici_sample.pdf    # Your bank statement PDF
-    icici_sample.csv    # Expected output format
-```
+### Step 3: Prepare Your Data
+You need both a PDF and the expected CSV output:
+- **PDF**: Bank statement PDF file
+- **CSV**: Expected output with columns: `['date', 'description', 'debit', 'credit', 'balance']`
 
-### Step 4: Generate Parser
-Create a custom parser for any bank:
+### Step 4: Generate Parser (Enhanced Autonomous Agent)
 ```bash
-python agent.py --target icici --pdf "path/to/your/statement.pdf"
+python agent.py --target icici --pdf "statement.pdf" --csv "expected.csv"
 ```
 
 ### Step 5: Parse PDFs
-Use the generated parser on any PDF:
 ```bash
-python agent.py --parse "statement.pdf" --bank icici --output "results.csv"
+python agent.py --parse "new_statement.pdf" --bank icici --output "results.csv"
 ```
 
-## 🧠 Agent Architecture
+## 🧠 Enhanced Agent Architecture
 
-The agent follows a **true agent paradigm** with self-improvement loops:
+The agent now features **enhanced autonomy** with session memory and extended learning:
 
 ```
 ┌─────────────┐    ┌──────────────┐    ┌─────────────┐    ┌─────────────┐
 │    PLAN     │ -> │ CALL TOOLS   │ -> │   OBSERVE   │ -> │   REFINE    │
 │             │    │              │    │             │    │             │
 │ • Analyze   │    │ • Generate   │    │ • Test      │    │ • Learn     │
-│   PDF       │    │   Code       │    │   Parser    │    │   from      │
-│ • Devise    │    │ • Write      │    │ • Validate  │    │   Errors    │
-│   Strategy  │    │   to File    │    │   Output    │    │ • Improve   │
-│             │    │ • Run Tests  │    │ • Compare   │    │   Next      │
-│             │    │              │    │   Results   │    │   Cycle     │
+│   PDF+CSV   │    │   Code       │    │   Parser    │    │   from      │
+│ • Validate  │    │ • Write      │    │ • Validate  │    │   Errors    │
+│   Schema    │    │   to File    │    │   Output    │    │ • Improve   │
+│ • Load      │    │ • Run Tests  │    │ • Compare   │    │   Next      │
+│   Memory    │    │              │    │   Results   │    │   Cycle     │
 └─────────────┘    └──────────────┘    └─────────────┘    └─────────────┘
                                                                    │
                                                                    │
@@ -59,15 +53,22 @@ The agent follows a **true agent paradigm** with self-improvement loops:
               ┌─────────────┐
               │   MEMORY    │
               │             │
-              │ • Failed    │
-              │   Attempts  │
-              │ • Success   │
-              │   Patterns  │
-              │ • Learning  │
+              │ • Session   │
+              │   Tracking  │
+              │ • Global    │
+              │   Learning  │
+              │ • Pattern   │
+              │   Storage   │
               └─────────────┘
 ```
 
-The agent maintains **short-term memory** and runs **≤3 correction cycles** until success, generating genuinely human-like code that doesn't look bot-created.
+**New Features:**
+- ✅ **Extended Retry Logic**: Up to 5 attempts (was 3)
+- ✅ **Session Memory**: Tracks conversation and learning
+- ✅ **Real-time Feedback**: Detailed CLI progress updates
+- ✅ **Enhanced Validation**: Better content and schema checking
+- ✅ **Global Learning**: Stores successful patterns across sessions
+- ✅ **Smart Error Classification**: Categorizes and learns from failures
 
 ## 📊 Parser Contract
 
@@ -84,8 +85,8 @@ def parse(pdf_path: str) -> pd.DataFrame:
 python agent.py --list-parsers
 
 # Create parser for different banks
-python agent.py --target sbi --pdf "sbi_statement.pdf"
-python agent.py --target hdfc --pdf "hdfc_statement.pdf"
+python agent.py --target sbi --pdf "sbi_statement.pdf" --csv "sbi_expected.csv"
+python agent.py --target hdfc --pdf "hdfc_statement.pdf" --csv "hdfc_expected.csv"
 
 # Parse without saving to file
 python agent.py --parse "statement.pdf" --bank icici
@@ -93,10 +94,13 @@ python agent.py --parse "statement.pdf" --bank icici
 
 ## 🎯 Core Features
 
-- ✅ **T1**: Agent loop with plan → generate → test → self-fix (≤3 attempts)
+- ✅ **T1**: Enhanced agent loop with plan → generate → test → self-fix (≤5 attempts)
 - ✅ **T2**: CLI command creates custom parser from PDF & CSV samples  
 - ✅ **T3**: Parser contract returns standardized DataFrame
-- ✅ **T4**: Automated testing with DataFrame.equals validation
-- ✅ **T5**: Complete documentation with agent architecture diagram
+- ✅ **T4**: Automated testing with enhanced validation
+- ✅ **T5**: Complete documentation with enhanced agent architecture
+- ✅ **NEW**: Session memory and global learning system
+- ✅ **NEW**: Real-time progress feedback and error categorization
+- ✅ **NEW**: Extended retry logic with intelligent refinement
 
-The agent generates **human-like code** with natural variable names, thoughtful comments, and robust error handling - not robotic patterns that look AI-generated.
+The agent generates **human-like code** with natural variable names, thoughtful comments, and robust error handling - designed for production banking systems.

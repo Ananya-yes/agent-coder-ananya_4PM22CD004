@@ -1,0 +1,16 @@
+{
+  "banks": {
+    "karnataka5": {
+      "successful_patterns": [
+        "date_format: %d/%m/%Y",
+        "date_format: %d-%m-%Y",
+        "date_format: %Y-%m-%d",
+        "date_format: %d %b %Y",
+        "date_format: %Y-%m-%d",
+        "working_parser_backup: C:\\Users\\Ragini Nigale\\OneDrive\\Desktop\\Agent code\\custom_parsers\\karnataka5_parser_working_backup.py"
+      ],
+      "failed_patterns": [],
+      "last_updated": "2025-09-17T10:56:29.210380"
+    }
+  }
+}

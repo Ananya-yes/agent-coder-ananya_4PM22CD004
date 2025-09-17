@@ -1,0 +1,6 @@
+date,description,debit,credit,balance
+2023-10-01,Opening Balance,,15535.00,15535.00
+2023-10-06,UPI:327904410119:AIRTELPREDIRECT1@axl,349.00,,15186.00
+2023-10-07,UPI Transaction,,500.00,15686.00
+2023-10-10,ATM Withdrawal,2000.00,,13686.00
+2023-10-15,Salary Credit,,25000.00,38686.00

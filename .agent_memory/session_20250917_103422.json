@@ -1,0 +1,67 @@
+{
+  "session_id": "20250917_103422",
+  "events": [
+    {
+      "timestamp": "2025-09-17T10:34:22.481141",
+      "event_type": "parser_creation_start",
+      "data": {
+        "bank_name": "karnataka",
+        "pdf_path": "c:\\Users\\Ragini Nigale\\Downloads\\4982XXXXXXXX3601_4118534875_unlocked.pdf",
+        "csv_path": "c:\\Users\\Ragini Nigale\\Downloads\\4982XXXXXXXX3601_4118534875_unlocked.csv"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:34:22.482561",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 1,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:34:22.487218",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 2,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:34:22.490889",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 3,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:34:22.495730",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 4,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:34:22.498922",
+      "event_type": "attempt_start",
+      "data": {
+        "attempt": 5,
+        "bank": "karnataka"
+      }
+    },
+    {
+      "timestamp": "2025-09-17T10:34:22.501983",
+      "event_type": "parser_creation_failed",
+      "data": {
+        "bank": "karnataka",
+        "attempts": 5,
+        "final_errors": [
+          "CSV schema mismatch: ['Statement for A/c 4982500100723601 Between 01-10-2023 and 27-04-2024'] != ['date', 'description', 'debit', 'credit', 'balance']",
+          "CSV schema mismatch: ['Statement for A/c 4982500100723601 Between 01-10-2023 and 27-04-2024'] != ['date', 'description', 'debit', 'credit', 'balance']",
+          "CSV schema mismatch: ['Statement for A/c 4982500100723601 Between 01-10-2023 and 27-04-2024'] != ['date', 'description', 'debit', 'credit', 'balance']"
+        ]
+      }
+    }
+  ]
+}
